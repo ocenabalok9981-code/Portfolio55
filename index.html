@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Far East & South-East Asia History</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+/* Animated Background */
+
+.bg{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+overflow:hidden;
+}
+
+.circle{
+position:absolute;
+border-radius:50%;
+filter:blur(100px);
+opacity:0.5;
+animation:float 10s infinite alternate;
+}
+
+.circle1{
+width:400px;
+height:400px;
+background:#00e5ff;
+top:-100px;
+left:-100px;
+}
+
+.circle2{
+width:350px;
+height:350px;
+background:#ff00c8;
+bottom:-100px;
+right:-100px;
+}
+
+.circle3{
+width:300px;
+height:300px;
+background:#7c4dff;
+top:50%;
+left:40%;
+}
+
+@keyframes float{
+from{
+transform:translateY(0px);
+}
+to{
+transform:translateY(40px);
+}
+}
+
+header{
+text-align:center;
+padding:70px 20px 40px;
+}
+
+header h1{
+font-size:3.2rem;
+font-weight:700;
+background:linear-gradient(to right,#00e5ff,#ff4ecd);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+header p{
+margin-top:15px;
+color:#d1d5db;
+font-size:1.1rem;
+}
+
+.container{
+width:92%;
+max-width:1400px;
+margin:auto;
+padding-bottom:100px;
+}
+
+/* Dropdown */
+
+.dropdown{
+margin-bottom:25px;
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:22px;
+overflow:hidden;
+backdrop-filter:blur(12px);
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.dropdown-btn{
+width:100%;
+padding:24px;
+background:none;
+border:none;
+color:white;
+font-size:1.2rem;
+font-weight:600;
+cursor:pointer;
+display:flex;
+justify-content:space-between;
+align-items:center;
+transition:0.3s;
+}
+
+.dropdown-btn:hover{
+background:rgba(255,255,255,0.07);
+}
+
+.dropdown-content{
+display:none;
+padding:25px;
+animation:fade 0.5s ease;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(-10px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* Flash Cards */
+
+.flashcards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+height:240px;
+perspective:1000px;
+}
+
+.card-inner{
+position:relative;
+width:100%;
+height:100%;
+transition:transform 0.9s;
+transform-style:preserve-3d;
+}
+
+.card:hover .card-inner{
+transform:rotateY(180deg);
+}
+
+.card-front,
+.card-back{
+position:absolute;
+width:100%;
+height:100%;
+border-radius:24px;
+padding:25px;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+backface-visibility:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.35);
+}
+
+.card-front{
+background:linear-gradient(135deg,#00bcd4,#0066ff);
+font-size:1.1rem;
+font-weight:600;
+}
+
+.card-back{
+background:linear-gradient(135deg,#ff4ecd,#7c4dff);
+transform:rotateY(180deg);
+font-size:1rem;
+line-height:1.7;
+}
+
+/* Important Box */
+
+.important{
+margin-top:60px;
+padding:35px;
+border-radius:24px;
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+}
+
+.important h2{
+margin-bottom:20px;
+color:#00e5ff;
+}
+
+.important ul{
+padding-left:25px;
+line-height:2;
+color:#e5e7eb;
+}
+
+footer{
+text-align:center;
+padding:30px;
+color:#9ca3af;
+font-size:0.95rem;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+header h1{
+font-size:2rem;
+}
+
+.dropdown-btn{
+font-size:1rem;
+}
+
+.card{
+height:260px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="bg">
+<div class="circle circle1"></div>
+<div class="circle circle2"></div>
+<div class="circle circle3"></div>
+</div>
+
+<header>
+<h1>Modern Far East History</h1>
+<p>Flash Card + Dropdown Based Premium Aesthetic Study Website</p>
+</header>
+
+<div class="container">
+
+<!-- ================= 2023 ================= -->
+
+<div class="dropdown">
+<button class="dropdown-btn">
+📘 পরীক্ষা ২০২৩
+<span>▼</span>
+</button>
+
+<div class="dropdown-content">
+
+<div class="flashcards">
+
+<div class="card"><div class="card-inner">
+<div class="card-front">‘তাইপিং’ শব্দের অর্থ কী?</div>
+<div class="card-back">তাইপিং শব্দের অর্থ মহান শান্তি।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">প্রথম আফিম যুদ্ধ কত সালে সংঘটিত হয়?</div>
+<div class="card-back">প্রথম আফিম যুদ্ধ ১৮৩৯ সালে সংঘটিত হয়।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">চীনে প্রতিষ্ঠিত প্রথম আধুনিক ব্যাংকের নাম কী?</div>
+<div class="card-back">The Imperial Bank of China.</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">সামুরাই কারা?</div>
+<div class="card-back">প্রাক-আধুনিক জাপানের পেশাদার যোদ্ধা শ্রেণি।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">ইন্দোনেশিয়ার স্বাধীনতা ঘোষণা করেন কে?</div>
+<div class="card-back">ড. আহমেদ সুকর্ণ।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">মাও সে তুং এর দ্রুত শিল্পায়ন নীতির নাম কী?</div>
+<div class="card-back">গ্রেট লিপ ফরওয়ার্ড নীতি।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">‘মেইজি’ শব্দের অর্থ কী?</div>
+<div class="card-back">সভ্যতা বা জ্ঞানদীপ্তি।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">জাপানের পূর্ব নাম কী ছিল?</div>
+<div class="card-back">নিপ্পন।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">May Fourth Incident কী?</div>
+<div class="card-back">১৯১৯ সালের ৪ মে চীনের ছাত্রদের আন্দোলন।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">‘শোগান’ শব্দের অর্থ কী?</div>
+<div class="card-back">প্রধান সেনানায়ক।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">ASEAN-এর পূর্ণরূপ কী?</div>
+<div class="card-back">Association of South East Asian Nations.</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">বার্মা কত সালে স্বাধীনতা লাভ করে?</div>
+<div class="card-back">১৯৪৮ সালের ৪ জানুয়ারি।</div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<!-- ================= 2022 ================= -->
+
+<div class="dropdown">
+<button class="dropdown-btn">
+🌏 পরীক্ষা ২০২২
+<span>▼</span>
+</button>
+
+<div class="dropdown-content">
+
+<div class="flashcards">
+
+<div class="card"><div class="card-inner">
+<div class="card-front">প্রাক-আধুনিক চীনে সরকারি কর্মচারীদের কী বলা হতো?</div>
+<div class="card-back">মান্দারিন বলা হতো।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">ক্যান্টন বন্দর কোন প্রদেশে?</div>
+<div class="card-back">কোয়াংসি প্রদেশে।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">কো হং কী?</div>
+<div class="card-back">চীনের ক্যান্টন শহরের বাণিজ্যিক সংস্থার একত্রিত সংগঠন।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">নজরানা প্রথা কোন দেশে?</div>
+<div class="card-back">চীন দেশে।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">আসিয়ান কত সালে গঠিত হয়?</div>
+<div class="card-back">১৯৬৭ সালে।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">কুয়োমিন টাং দলের নেতা কে?</div>
+<div class="card-back">ড. সান ইয়াত সেন।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">প্রথম চীন-জাপান যুদ্ধ কখন?</div>
+<div class="card-back">১৮৯৪-১৮৯৫ সালে।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">The Tiger of Bicycle কোন দেশ?</div>
+<div class="card-back">ভিয়েতনাম।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">Land of the Rising Sun কোন দেশ?</div>
+<div class="card-back">জাপান।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">মেইজি শাসন কত সালে পুনঃপ্রতিষ্ঠিত হয়?</div>
+<div class="card-back">১৮৬৭ সালে।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">মালাক্কা প্রণালী কোথায়?</div>
+<div class="card-back">ইন্দোনেশিয়া ও মালয়েশিয়ায়।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">ইন্দোনেশিয়ার পূর্ব নাম কী?</div>
+<div class="card-back">ডাচ ইস্ট ইন্ডিজ।</div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<!-- ================= 2021 ================= -->
+
+<div class="dropdown">
+<button class="dropdown-btn">
+⚔️ পরীক্ষা ২০২১
+<span>▼</span>
+</button>
+
+<div class="dropdown-content">
+
+<div class="flashcards">
+
+<div class="card"><div class="card-inner">
+<div class="card-front">প্রথম আফিম যুদ্ধ কাদের মধ্যে?</div>
+<div class="card-back">ব্রিটেন ও চীনের মধ্যে।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">শত দিবসের সংস্কার ঘোষণা করেন কে?</div>
+<div class="card-back">সম্রাট গুয়াংজু।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">বোগের সন্ধি কার মধ্যে?</div>
+<div class="card-back">চীন ও ব্রিটিশদের মধ্যে।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">Age of Isolation কোন যুগ?</div>
+<div class="card-back">১৬৩৯ থেকে ১৮৫৩ সাল পর্যন্ত।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">মেইজি শব্দের অর্থ কী?</div>
+<div class="card-back">সভ্যতা বা জ্ঞানদীপ্তি।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">জাপানের পূর্ব নাম কী?</div>
+<div class="card-back">নিপ্পন।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">শোগান শব্দের অর্থ কী?</div>
+<div class="card-back">প্রধান সেনানায়ক।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">জাপানের শেক্সপিয়র কাকে বলা হয়?</div>
+<div class="card-back">চিকা মাৎসু মোনজিয়েমনকে।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">মুক্তভূমি কোন দেশ?</div>
+<div class="card-back">থাইল্যান্ড।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">জাপান মাঞ্চুরিয়া আক্রমণ করে কবে?</div>
+<div class="card-back">১৯৩১ সালের ১৮ সেপ্টেম্বর।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">ভিয়েতনাম আন্দোলনের নেতা কে?</div>
+<div class="card-back">হো চি মিন।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">ASEAN এর পূর্ণরূপ কী?</div>
+<div class="card-back">Association of South East Asian Nations.</div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<!-- ================= 2020 ================= -->
+
+<div class="dropdown">
+<button class="dropdown-btn">
+🔥 পরীক্ষা ২০২০
+<span>▼</span>
+</button>
+
+<div class="dropdown-content">
+
+<div class="flashcards">
+
+<div class="card"><div class="card-inner">
+<div class="card-front">Mandarin কাকে বলা হতো?</div>
+<div class="card-back">সরকারি কর্মচারীদের।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">নজরানা প্রথা কোথায়?</div>
+<div class="card-back">চীন দেশে।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">তাইপিং শব্দের অর্থ কী?</div>
+<div class="card-back">মহান শান্তি।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">প্রথম আধুনিক ব্যাংকের নাম কী?</div>
+<div class="card-back">Imperial Bank of China.</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">প্রথম চীন-জাপান যুদ্ধ কখন?</div>
+<div class="card-back">১৮৯৪-১৮৯৫ সালে।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">KMT-এর পূর্ণরূপ কী?</div>
+<div class="card-back">Kuomintang.</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">সামুরাই কারা?</div>
+<div class="card-back">জাপানের পেশাদার যোদ্ধা শ্রেণি।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">মালাক্কা প্রণালী কোথায়?</div>
+<div class="card-back">ইন্দোনেশিয়া ও মালয়েশিয়া।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">বার্মা কোন দেশের উপনিবেশ?</div>
+<div class="card-back">ব্রিটেন।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">ইন্দোনেশিয়ার স্বাধীনতা ঘোষণা করেন কে?</div>
+<div class="card-back">ড. আহমেদ সুকর্ণ।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">Emerging Tiger কোন দেশ?</div>
+<div class="card-back">মালয়েশিয়া।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">মালয়েশিয়া ও ইন্দোনেশিয়ার রাজধানী?</div>
+<div class="card-back">কুয়ালালামপুর ও জাকার্তা।</div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<!-- ================= 2019 ================= -->
+
+<div class="dropdown">
+<button class="dropdown-btn">
+🌟 পরীক্ষা ২০১৯
+<span>▼</span>
+</button>
+
+<div class="dropdown-content">
+
+<div class="flashcards">
+
+<div class="card"><div class="card-inner">
+<div class="card-front">মেইজি শব্দের অর্থ কী?</div>
+<div class="card-back">সভ্যতা বা জ্ঞানদীপ্তি।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">ইন্দোনেশিয়ার পূর্বনাম কী?</div>
+<div class="card-back">ডাচ ইস্ট ইন্ডিজ।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">দূরপ্রাচ্যের দুটি দেশ?</div>
+<div class="card-back">চীন ও জাপান।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">জাপানের পূর্ব নাম কী?</div>
+<div class="card-back">নিপ্পন।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">জাপানের শেক্সপিয়র কে?</div>
+<div class="card-back">চিকা মাৎসু মোনজিয়েমন।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">শোগান শব্দের অর্থ?</div>
+<div class="card-back">প্রধান সেনানায়ক।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">Country Trade কী?</div>
+<div class="card-back">দূরপ্রাচ্য ও দক্ষিণ-পূর্ব এশিয়ার দেশগুলোর আন্তঃব্যবসায়িক সংস্থা।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">মুক্তভূমি কোন দেশ?</div>
+<div class="card-back">থাইল্যান্ড।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">মাঞ্চুরিয়া আক্রমণ কবে?</div>
+<div class="card-back">১৯৩১ সালে।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">চীনের মহাপ্রাচীর কার আমলে?</div>
+<div class="card-back">সম্রাট কিন শিহুয়াং।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">Land of the Rising Sun কোন দেশ?</div>
+<div class="card-back">জাপান।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">হো চি মিন কে?</div>
+<div class="card-back">ভিয়েতনাম স্বাধীনতা আন্দোলনের প্রধান নেতা।</div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<!-- ================= 2018 ================= -->
+
+<div class="dropdown">
+<button class="dropdown-btn">
+💎 পরীক্ষা ২০১৮
+<span>▼</span>
+</button>
+
+<div class="dropdown-content">
+
+<div class="flashcards">
+
+<div class="card"><div class="card-inner">
+<div class="card-front">প্রাক-আধুনিক যুগে চীনের প্রধান পেশা কী?</div>
+<div class="card-back">কৃষিকাজ।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">কো হং কী?</div>
+<div class="card-back">বাণিজ্যিক সংস্থার একত্রিত সংগঠন।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">নজরানা প্রথা কোথায় প্রচলিত?</div>
+<div class="card-back">চীন দেশে।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">প্রথম আফিম যুদ্ধ কবে?</div>
+<div class="card-back">১৮৩৯ সালে।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">প্রথম আধুনিক ব্যাংকের নাম?</div>
+<div class="card-back">The Imperial Bank of China.</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">সামুরাই কারা?</div>
+<div class="card-back">জাপানের পেশাদার যোদ্ধা শ্রেণি।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">প্রথম চীন-জাপান যুদ্ধ কবে?</div>
+<div class="card-back">১৮৯৪-১৮৯৫ সালে।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">ইন্দোনেশিয়ার পূর্বনাম?</div>
+<div class="card-back">ডাচ ইস্ট ইন্ডিজ।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">ইন্দোনেশিয়ার স্বাধীনতা ঘোষণা করেন কে?</div>
+<div class="card-back">ড. আহমেদ সুকর্ণ।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">ASEAN-এর পূর্ণরূপ?</div>
+<div class="card-back">Association of South East Asian Nations.</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">দক্ষিণ-পূর্ব এশিয়ায় কয়টি দেশ আছে?</div>
+<div class="card-back">১১টি।</div>
+</div></div>
+
+<div class="card"><div class="card-inner">
+<div class="card-front">মালয়েশিয়া কবে স্বাধীনতা লাভ করে?</div>
+<div class="card-back">১৯৫৭ সালের আগস্ট মাসে।</div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<!-- Important Notes -->
+
+<div class="important">
+
+<h2>🔥 Ultra Important Quick Revision</h2>
+
+<ul>
+<li>তাইপিং = মহান শান্তি</li>
+<li>মেইজি = সভ্যতা / জ্ঞানদীপ্তি</li>
+<li>শোগান = প্রধান সেনানায়ক</li>
+<li>নিপ্পন = জাপানের পুরোনো নাম</li>
+<li>ASEAN গঠিত = ১৯৬৭</li>
+<li>প্রথম আফিম যুদ্ধ = ১৮৩৯</li>
+<li>প্রথম চীন-জাপান যুদ্ধ = ১৮৯৪-১৮৯৫</li>
+<li>ইন্দোনেশিয়ার পুরোনো নাম = ডাচ ইস্ট ইন্ডিজ</li>
+<li>ভিয়েতনামের নেতা = হো চি মিন</li>
+<li>Land of the Rising Sun = জাপান</li>
+<li>Emerging Tiger = মালয়েশিয়া</li>
+<li>The Tiger of Bicycle = ভিয়েতনাম</li>
+<li>মুক্তভূমি = থাইল্যান্ড</li>
+</ul>
+
+</div>
+
+</div>
+
+<footer>
+✨ Premium Aesthetic Educational Website | Flashcard Revision System
+</footer>
+
+<script>
+
+const dropdowns = document.querySelectorAll(".dropdown-btn");
+
+dropdowns.forEach(button => {
+
+button.addEventListener("click", () => {
+
+const content = button.nextElementSibling;
+
+if(content.style.display === "block"){
+content.style.display = "none";
+button.querySelector("span").innerHTML = "▼";
+}
+else{
+content.style.display = "block";
+button.querySelector("span").innerHTML = "▲";
+}
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
